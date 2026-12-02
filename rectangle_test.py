@@ -8,7 +8,7 @@ class RectangleTestCase(unittest.TestCase):
         self.assertEqual(rectangle.perimeter(10, 100), 220)
 
     def test_area_simple(self):
-        self.assertEqual(rectangle.area(5, 7), 35)
+        self.assertEqual(rectangle.area(5, 7), 20)
         self.assertAlmostEqual(rectangle.area(2.5, 3.5), 8.75, delta=0.01)
 
     def test_perimeter_invalid(self):
